@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Liga Jachallera</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#03d003">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<meta name="apple-mobile-web-app-title" content="Liga Jachallera">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+  <div class="logo">
+    <img src="imagenes/logoshengi.png" class="logo-img">
+
+    <div class="logo-texto">
+      <span class="verde">LIGA</span> 2026<br>
+      <span class="verde">JACHALLERA</span>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#" id="btn-inicio" class="activo">INICIO</a>
+    <a href="javascript:void(0)" id="btn-partidos">PARTIDOS</a>
+    <a href="#" id="btn-posiciones" class="activo">POSICIONES</a>
+    <a href="#" id="btn-goleadores">GOLEADORES</a>
+
+   <div class="dropdown">
+
+  <a href="#" class="dropdown-btn">
+    MAS <i class="fa-solid fa-chevron-down"></i>
+  </a>
+
+  <div class="dropdown-content">
+
+    <a href="#" class="MAS-btn activa-cat" data-cat="primera">
+      Primera División
+    </a>
+
+    <a href="#" class="MAS-btn" data-cat="segunda">
+      Segunda División "B"
+    </a>
+
+    <a href="#" class="MAS-btn" data-cat="femenino">
+      Femenino
+    </a>
+
+    <a href="#" onclick="compartirPagina(); return false;">
+      📤 Compartir página
+    </a>
+
+    <a href="#" onclick="copiarEnlace(); return false;">
+      🔗 Copiar enlace
+    </a>
+
+  </div>
+
+</div>
+  </div>
+
+</div>
+
+</header>
+<!-- INICIO / RESUMEN -->
+<section id="inicio-section" class="inicio-contenido">
+
+  <div class="inicio-principal">
+
+    <div class="titulo-seccion">
+      <h2>ENCUENTROS ANTERIORES</h2>
+      <span>ÚLTIMOS RESULTADOS</span>
+    </div>
+
+    <div class="carrusel-resultados">
+
+  <button class="flecha-resultados" id="resultados-anterior" aria-label="Ver categoría anterior">
+    &#10094;
+  </button>
+
+  <div class="resultados-ventana" id="resultados-ventana">
+
+    <div class="resultados-pista">
+
+      <section class="resultados-categoria">
+        <h3>PRIMERA DIVISIÓN A</h3>
+        <div id="resumen-partidos-a" class="resumen-partidos"></div>
+      </section>
+
+      <section class="resultados-categoria">
+        <h3>SEGUNDA DIVISIÓN B</h3>
+        <div id="resumen-partidos-b" class="resumen-partidos"></div>
+      </section>
+
+    </div>
+
+  </div>
+
+  <button class="flecha-resultados" id="resultados-siguiente" aria-label="Ver categoría siguiente">
+    &#10095;
+  </button>
+
+</div>
+
+  </div>
+
+  <aside class="inicio-lateral">
+
+    <div class="mini-tabla-bloque">
+      <h2>TABLA DE CLASIFICACIÓN A</h2>
+      <div id="mini-tabla-primera"></div>
+    </div>
+
+    <div class="mini-tabla-bloque">
+      <h2>TABLA DE CLASIFICACIÓN B</h2>
+      <div id="mini-tabla-segunda"></div>
+    </div>
+
+  </aside>
+
+  <div class="inicio-noticias">
+
+    <h2>Noticias</h2>
+
+    <div class="noticias-placeholder">
+      Próximamente, novedades de la Liga Jachallera
+    </div>
+
+  </div>
+
+</section>
+<!-- POSICIONES -->
+<section id="posiciones-section">
+
+ <div class="fila encabezado">
+  <span>Club</span>
+  <span>GF</span>
+  <span>GC</span>
+  <span>DG</span>
+  <span>PTS</span>
+</div>
+
+  <div id="tabla"></div>
+
+</section>
+
+<!-- PARTIDOS -->
+<section id="partidos-section">
+
+  <div class="fechas">
+    <span>FECHA 1</span>
+    <span>FECHA 2</span>
+    <span>FECHA 3</span>
+    <span>FECHA 4</span>
+    <span>FECHA 5</span>
+    <span>FECHA 6</span>
+    <span>FECHA 7</span>
+    <span>FECHA 8</span>
+    <span >FECHA 9</span>
+    <span >FECHA 10</span>
+    <span  >FECHA 11</span>
+    <span >FECHA 12</span>
+    <span>FECHA 13</span>
+    <span >FECHA 14</span>
+    <span>FECHA 15</span>
+    <span>FECHA 16</span>
+    <span class="activa">FECHA 17</span>
+    <span>FECHA 18</span>
+    <span>FECHA 19</span>
+    <span>FECHA 20</span>
+    <span>FECHA 21</span>
+    <span>FECHA 22</span>
+  </div>
+
+  <div class="anuncios-slider">
+
+    <div class="track">
+
+      <img src="anuncios/1.png">
+      <img src="anuncios/2.png">
+      <img src="anuncios/3.png">
+      <img src="anuncios/4.png">
+      <img src="anuncios/5.png">
+      <img src="anuncios/6.png">
+      <img src="anuncios/7.png">
+      <img src="anuncios/8.png">
+      <img src="anuncios/9.png">
+      <img src="anuncios/10.png">
+      
+
+      <img src="anuncios/1.png">
+      <img src="anuncios/2.png">
+      <img src="anuncios/3.png">
+      <img src="anuncios/4.png">
+      <img src="anuncios/5.png">
+      <img src="anuncios/6.png">
+      <img src="anuncios/7.png">
+      <img src="anuncios/8.png">
+      <img src="anuncios/9.png">
+      <img src="anuncios/10.png">
+
+    </div>
+
+  </div>
+
+  <div id="lista-partidos"></div>
+
+</section>
+
+<!-- GOLEADORES -->
+<section id="goleadores-section">
+
+  <h2>GOLEADORES</h2>
+
+  <div id="lista-goleadores"></div>
+
+</section>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+
+  window.addEventListener("load", () => {
+
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(registration => {
+        console.log("Liga Jachallera preparada como aplicación");
+      })
+      .catch(error => {
+        console.error("Error al preparar la aplicación:", error);
+      });
+
+  });
+
+}
+</script>
+
+<footer>
+
+  <div class="footer-contenido">
+
+    <div class="sponsors">
+
+      <h3>SPONSORS</h3>
+
+      <div class="sponsors-container">
+        <img src="anuncios/sponsor1.png">
+        <img src="anuncios/sponsor2.png">
+        <img src="anuncios/sponsor3.png">
+        <img src="anuncios/sponsor4.png">
+        <img src="anuncios/sponsor5.png">
+        <img src="anuncios/sponsor6.png">
+        
+      </div>
+
+      <p>© 2026 SHENGI Studio</p>
+
+      <div class="redes">
+
+        <a href="https://instagram.com/shengistudio" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://facebook.com/Shengistudio" target="_blank">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="mailto:shengistudio@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>

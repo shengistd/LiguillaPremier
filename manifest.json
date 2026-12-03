@@ -1,0 +1,26 @@
+
+{
+  "id": "/",
+  "name": "Liga Jachallera",
+  "short_name": "Liga Jachallera",
+  "description": "Resultados, posiciones y noticias del fútbol jachallero.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f0f",
+  "theme_color": "#03d003",
+  "icons": [
+    {
+      "src": "imagenes/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "imagenes/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
